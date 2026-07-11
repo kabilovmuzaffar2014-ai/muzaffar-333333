@@ -1,0 +1,145 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #0F1D36;
+}
+.container{
+    width:700px;
+    background-color: #102443;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+ 
+}
+input{
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 10px;
+    top: 30px;
+    position: relative;
+}
+button{
+    display:block;
+    width: 200px;
+    margin:30px auto;
+    padding:10px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(90deg,#17e39f,#1dd0b4);
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+    position: relative;
+    top: 30px;
+}
+
+
+h1{
+    color: white;
+    font-size: 35px;
+    position: relative;
+    top: 20px;
+}
+p{
+    color:  grey;
+    top: 10px;
+    position: relative;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px ;
+}
+
+span{
+    color: #25D49E;
+}
+
+.box{
+
+    background-color: #102443;
+
+    border-radius: 20px;
+
+}
+
+
+#name-input{
+    width: 80%;
+    height: 50px;
+    background: #102443;
+    border: 2px solid #29476E;
+    border-radius: 18px;
+    outline: none;
+    color: white;
+    font-size: 22px;
+    padding: 0 25px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+
+#name-input::placeholder{
+    color: #8F9BB3;
+    font-size: 20px;
+}
+
+#name-input:focus{
+    border-color: #25D49E;
+    box-shadow: 0 0 15px rgba(37,212,158,.35);
+}
+
+#submit-button{
+    margin-top: 25px;
+    width: 180px;
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    background: #25D49E;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#submit-button:hover{
+    background: #1DBA8A;
+    transform: translateY(-2px);
+}
+
+#result{
+    margin-top: 35px;
+    color: white;
+}
+
+
+.country-list{
+    width:100%;
+    margin-top:40px;
+    background:#132544;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid #223d63;
+}
+
+.country-card{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:20px;
+    border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+.country-card:last-child{
+    border:none;
+}
+
